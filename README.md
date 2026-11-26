@@ -12,10 +12,10 @@ What it has
 built with
   HTML and  CSS
 
- How to run 
+How to run 
    Download the project folder then open index.html in your browser
 
- Ideas for later
+Ideas for later
    make the links go to real pages
    make the page work on phones
 
